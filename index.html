@@ -1,1 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <title>Privacy Policy — The Listener</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+    }
 
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+
+    .lang-nav {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-nav a {
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-nav a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .lang-nav a.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    body.js-tabs .policy {
+      display: none;
+    }
+
+    body.js-tabs .policy.active {
+      display: block;
+    }
+
+    .policy {
+      margin-bottom: 48px;
+    }
+
+    body.js-tabs .policy {
+      margin-bottom: 0;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      line-height: 1.25;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin: 28px 0 10px;
+      line-height: 1.35;
+    }
+
+    h3 {
+      font-size: 1rem;
+      margin: 18px 0 6px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul, ol {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 22px;
+    }
+
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0 22px;
+      font-size: 0.95rem;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .divider {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+
+    body.js-tabs .divider {
+      display: none;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">The Listener — Privacy Policy</div>
+      <nav class="lang-nav" aria-label="Language selection">
+        <a href="#en" data-lang="en">English</a>
+        <a href="#uk" data-lang="uk">Українська</a>
+        <a href="#ru" data-lang="ru">Русский</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ENGLISH -->
+      <section id="en" lang="en" class="policy">
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          <strong>Game:</strong> The Listener &nbsp;|&nbsp;
+          <strong>Developer:</strong> Zubak Oleksandr &nbsp;|&nbsp;
+          <strong>Effective Date:</strong> December 31, 2026
+        </p>
+
+        <p>This Privacy Policy explains how <strong>Zubak Oleksandr</strong> (“Developer”, “we”, “us”, or “our”) collects, uses, shares, and protects information when you download, install, or play the mobile game <strong>The Listener</strong> (“Game”).</p>
+
+        <div class="summary-box">
+          <strong>Short Overview:</strong> The Listener does not require account registration and does not directly collect your real name, phone number, contacts, photos, camera, microphone, or precise GPS location. The Game connects to the internet for advertisements, leaderboards/rankings, and updates, and uses <strong>Unity Engine</strong>, <strong>Unity Ads</strong>, and <strong>Unity Analytics</strong>, which may automatically process certain device, usage, and advertising data. The Game is intended for players aged <strong>13 and older</strong>.
+        </div>
+
+        <h2>1. Information We and Third-Party SDKs Collect</h2>
+        <p>We do not ask you to create an account inside The Listener, and we do not intentionally collect sensitive personal data (such as racial or ethnic origin, health information, biometric data, or precise geolocation).</p>
+        <p>However, when you play The Listener, the following categories of information may be processed automatically or voluntarily:</p>
+        <ul>
+          <li><strong>Device and Technical Information (Unity Engine / Unity Analytics / Unity Ads):</strong> Device model and manufacturer, operating system version, language settings, screen resolution, mobile carrier/network status, app version, crash and error diagnostics, and IP address (which may be used to infer approximate location, such as country or region).</li>
+          <li><strong>Identifiers:</strong> Resettable platform advertising identifiers (such as the Google Advertising ID / AAID) and app-scoped or SDK-generated installation/player identifiers used by Unity services.</li>
+          <li><strong>Gameplay and Analytics Data (Unity Analytics):</strong> Session timestamps and duration, game progression, feature interactions, in-game events, and performance metrics.</li>
+          <li><strong>Advertising Interaction Data (Unity Ads):</strong> Ad impressions, clicks, video ad completions, ad frequency metrics, and fraud-prevention signals.</li>
+          <li><strong>Leaderboards / Rankings and Updates (Internet Access):</strong> Basic connection data (such as IP address and app version) required to deliver updates, verify availability, and fetch or display leaderboard standings. If you submit a score or optional display nickname to a leaderboard, that information is processed to display rankings.</li>
+          <li><strong>Support Communications (Voluntary):</strong> If you contact us by email at <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a>, we receive your email address and the contents of your message solely to respond to your inquiry.</li>
+        </ul>
+
+        <h2>2. How We Use Information</h2>
+        <p>Information processed through the Game is used for the following purposes:</p>
+        <ul>
+          <li>Operating, maintaining, and updating The Listener and supporting features such as leaderboards/rankings.</li>
+          <li>Analyzing gameplay, measuring performance, diagnosing technical issues, and fixing crashes or bugs (Unity Analytics).</li>
+          <li>Displaying contextual or personalized advertisements, capping ad frequency, measuring ad effectiveness, and preventing ad fraud (Unity Ads).</li>
+          <li>Protecting the security and integrity of the Game, including preventing cheating or abuse.</li>
+          <li>Responding to player questions and support requests, and complying with applicable legal obligations.</li>
+        </ul>
+
+        <h2>3. Legal Bases for Processing (EEA, UK, and Switzerland)</h2>
+        <p>Where the EU General Data Protection Regulation (GDPR), UK GDPR, or Swiss data protection law applies, data is processed on the following legal bases:</p>
+        <ul>
+          <li><strong>Consent:</strong> For personalized advertising, non-essential analytics, or the use of advertising identifiers where consent is legally required. You can withdraw consent at any time via in-game privacy options (where shown) or your device settings.</li>
+          <li><strong>Legitimate Interests:</strong> To maintain core Game functionality, perform essential diagnostics and bug fixing, prevent fraud and abuse, serve non-personalized/contextual ads, and respond to support inquiries, provided these interests do not override your rights.</li>
+          <li><strong>Performance of a Contract:</strong> To provide core requested features of the Game, such as updates and leaderboards.</li>
+          <li><strong>Legal Obligation:</strong> To comply with applicable laws, regulations, or lawful requests from public authorities.</li>
+        </ul>
+
+        <h2>4. Third-Party Services and Data Sharing</h2>
+        <p>We do not sell your personal information for money. To operate the Game, technical and usage data may be shared with or collected directly by the following third-party service providers, each acting under its own privacy policy:</p>
+        <ul>
+          <li><strong>Unity Technologies (Unity Engine, Unity Ads, Unity Analytics):</strong> <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
+          <li><strong>Google Play Services / Android Platform:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        </ul>
+        <p>We may also disclose information if required to do so by law, court order, or valid governmental request, or if necessary to protect our legal rights, players, or the public, or as part of a merger, acquisition, or transfer of game assets.</p>
+
+        <h2>5. International Data Transfers</h2>
+        <p>Our third-party partners (including Unity Technologies and platform providers) operate globally. As a result, data may be transferred to and processed on servers located outside your country of residence, including in the United States and other jurisdictions whose data protection laws may differ from those in your country. Where required by law (for example, under the GDPR), transfers rely on appropriate safeguards provided by those partners, such as Standard Contractual Clauses (SCCs) or applicable adequacy frameworks.</p>
+
+        <h2>6. Data Retention and Deletion</h2>
+        <ul>
+          <li><strong>Local Game Data:</strong> Settings or progress stored locally on your device remain until you clear the Game’s app data or uninstall the Game.</li>
+          <li><strong>Support Emails:</strong> Emails sent to <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a> are retained only as long as reasonably necessary to resolve your request and comply with legal requirements (typically no longer than 12 months after closure).</li>
+          <li><strong>Unity SDK Data:</strong> Data collected by Unity Ads and Unity Analytics is retained and deleted in accordance with Unity Technologies’ retention schedules and privacy policy.</li>
+        </ul>
+        <p>To request access to or deletion of any personal data held directly by us, contact <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a>. To delete or reset advertising data stored on your Android device, reset or delete your Advertising ID in your device settings.</p>
+
+        <h2>7. Advertising Controls and Opt-Out</h2>
+        <p>You can limit or opt out of personalized advertisements at any time:</p>
+        <ul>
+          <li><strong>Android Device Settings:</strong> Open <em>Settings → Privacy → Ads</em> (or <em>Settings → Google → Ads</em>, depending on your Android version) and select <strong>Delete advertising ID</strong> or <strong>Reset advertising ID</strong> / opt out of ad personalization.</li>
+          <li><strong>In-Game Privacy Controls:</strong> Where required by law (such as in the EEA, UK, or certain US states), Unity Ads provides a privacy/consent notice allowing you to manage ad preferences or opt out of personalized ads.</li>
+        </ul>
+        <p>Note that opting out of personalized ads does not remove ads completely; you may still see non-personalized (contextual) advertisements.</p>
+
+        <h2>8. Your Privacy Rights Worldwide</h2>
+        <h3>EEA, UK, and Switzerland (GDPR / UK GDPR)</h3>
+        <p>Depending on your location, you may have the right to access, correct, or erase your personal data, restrict or object to processing (including for direct marketing), request data portability, withdraw consent at any time, and lodge a complaint with your local data protection supervisory authority.</p>
+
+        <h3>United States Residents (including California CCPA/CPRA and Other State Laws)</h3>
+        <p>Under applicable US state privacy laws (such as those in California, Virginia, Colorado, Connecticut, Texas, and other states with comprehensive privacy statutes), you may have the right to know/access what personal information is collected, request deletion or correction of personal information, opt out of targeted advertising, and not be discriminated against for exercising your rights.</p>
+        <p>While we do not sell personal data for monetary consideration, disclosing device identifiers and IP addresses to third-party advertising networks (such as Unity Ads) for cross-context behavioral advertising may be considered “sharing” or a “sale” under certain US state laws (such as the CCPA/CPRA). You may opt out using the Android Advertising ID controls described in Section 7, Unity’s privacy options when prompted in the Game, or by contacting us at <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a>.</p>
+
+        <h3>Other Regions</h3>
+        <p>Players outside the EEA, UK, and US (including in Ukraine and other jurisdictions) may also have rights under local data protection laws to be informed about data processing, request access or correction, withdraw consent, or request deletion. To exercise any of these rights, please email us at the address below.</p>
+
+        <h2>9. Children’s Privacy</h2>
+        <p>The Listener is <strong>not directed at or intended for children under the age of 13</strong> (or a higher age where required by local law, such as up to 16 in certain EEA countries for digital consent). We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe a child has provided personal data to us through the Game, please contact <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a> so we can promptly review and remove the information.</p>
+
+        <h2>10. Data Security</h2>
+        <p>We take reasonable technical and organizational measures—and rely on reputable platform and SDK providers that use standard protections such as encrypted HTTPS/TLS transit—to protect data processed in connection with The Listener. However, no method of internet transmission or electronic storage is completely immune to risk, so absolute security cannot be guaranteed.</p>
+
+        <h2>11. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect changes in The Listener, the SDKs we use, or legal requirements. Any updates will be published on this page with a revised Effective Date. Continuing to play the Game after changes take effect means you acknowledge the updated policy.</p>
+
+        <h2>12. Contact Us</h2>
+        <p>If you have any questions, requests, or concerns regarding this Privacy Policy or your privacy rights, please contact the Developer:</p>
+        <ul>
+          <li><strong>Developer:</strong> Zubak Oleksandr</li>
+          <li><strong>Game:</strong> The Listener</li>
+          <li><strong>Email:</strong> <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <hr class="divider">
+
+      <!-- UKRAINIAN -->
+      <section id="uk" lang="uk" class="policy">
+        <h1>Політика конфіденційності</h1>
+        <p class="meta">
+          <strong>Гра:</strong> The Listener &nbsp;|&nbsp;
+          <strong>Розробник:</strong> Zubak Oleksandr &nbsp;|&nbsp;
+          <strong>Дата набрання чинності:</strong> 31 грудня 2026 р.
+        </p>
+
+        <p>Ця Політика конфіденційності пояснює, як <strong>Zubak Oleksandr</strong> («Розробник», «ми») збирає, використовує, передає та захищає інформацію, коли ви завантажуєте, встановлюєте або граєте в мобільну гру <strong>The Listener</strong> («Гра»).</p>
+
+        <div class="summary-box">
+          <strong>Коротко про головне:</strong> Гра The Listener не вимагає реєстрації облікового запису і безпосередньо не збирає ваше справжнє ім’я, номер телефону, контакти, фотографії, дані камери, мікрофона чи точну геолокацію GPS. Гра використовує інтернет для показу реклами, роботи рейтингів і перевірки оновлень, а також працює на <strong>Unity Engine</strong> із підключеними <strong>Unity Ads</strong> і <strong>Unity Analytics</strong>, які можуть автоматично обробляти технічні, ігрові та рекламні дані. Гра призначена для користувачів віком <strong>від 13 років</strong>.
+        </div>
+
+        <h2>1. Які дані збираємо ми та сторонні SDK</h2>
+        <p>Ми не вимагаємо створювати акаунт у The Listener і не збираємо навмисно чутливі персональні дані (такі як етнічне походження, відомості про здоров’я, біометричні дані або точну геолокацію).</p>
+        <p>Водночас під час використання Гри автоматично або добровільно можуть оброблятися такі категорії даних:</p>
+        <ul>
+          <li><strong>Технічні дані та інформація про пристрій (Unity Engine / Unity Analytics / Unity Ads):</strong> модель і виробник пристрою, версія операційної системи, мова інтерфейсу, роздільна здатність екрана, тип мережі / мобільний оператор, версія Гри, звіти про помилки та збої, IP-адреса (яка може використовуватися для визначення орієнтовного місцезнаходження — країни або регіону).</li>
+          <li><strong>Ідентифікатори:</strong> скидувані рекламні ідентифікатори платформи (наприклад, рекламний ідентифікатор Google / AAID) та внутрішні ідентифікатори встановлення чи гравця, які створюються SDK Unity.</li>
+          <li><strong>Ігрова статистика та аналітика (Unity Analytics):</strong> час і тривалість сесій, ігровий прогрес, події в Грі, взаємодія з функціями та показники продуктивності.</li>
+          <li><strong>Рекламні дані (Unity Ads):</strong> покази реклами, кліки, перегляди відеореклами, частота показів і технічні сигнали для запобігання шахрайству.</li>
+          <li><strong>Рейтинги та оновлення (доступ до інтернету):</strong> базові технічні дані з’єднання (зокрема IP-адреса та версія Гри), необхідні для перевірки оновлень і завантаження/відображення рейтингів. Якщо гравець надсилає свій результат або нікнейм у рейтинг, ці дані обробляються для відображення таблиці результатів.</li>
+          <li><strong>Звернення до підтримки (добровільно):</strong> якщо ви пишете нам на <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a>, ми отримуємо вашу адресу електронної пошти та текст листа виключно для відповіді на ваш запит.</li>
+        </ul>
+
+        <h2>2. Як використовуються дані</h2>
+        <p>Інформація, що обробляється у Грі, використовується для:</p>
+        <ul>
+          <li>забезпечення роботи, підтримки та оновлення The Listener, зокрема роботи рейтингів;</li>
+          <li>аналізу ігрового процесу, вимірювання продуктивності, діагностики збоїв і виправлення помилок (Unity Analytics);</li>
+          <li>показу контекстної або персоналізованої реклами, обмеження частоти показів, оцінки її ефективності та захисту від шахрайства (Unity Ads);</li>
+          <li>захисту безпеки та цілісності Гри (зокрема запобігання нечесній грі чи зловживанням);</li>
+          <li>відповіді на звернення користувачів і виконання вимог законодавства.</li>
+        </ul>
+
+        <h2>3. Правові підстави обробки (ЄЕЗ, Велика Британія та Швейцарія)</h2>
+        <p>У випадках, коли застосовується Загальний регламент про захист даних ЄС (GDPR), UK GDPR або законодавство Швейцарії, обробка даних здійснюється на таких правових підставах:</p>
+        <ul>
+          <li><strong>Згода:</strong> для персоналізованої реклами, необов’язкової аналітики або використання рекламних ідентифікаторів, коли закон вимагає згоди. Її можна відкликати будь-коли в налаштуваннях конфіденційності у Грі (якщо доступно) або в налаштуваннях пристрою.</li>
+          <li><strong>Законні інтереси:</strong> для підтримання базової роботи Гри, технічної діагностики, виправлення помилок, запобігання шахрайству, показу неперсоналізованої реклами та відповідей на листи підтримки — за умови, що це не порушує ваші права.</li>
+          <li><strong>Виконання договору:</strong> для надання основних запитаних функцій Гри (наприклад, оновлень і рейтингів).</li>
+          <li><strong>Юридичне зобов’язання:</strong> для дотримання норм права та законних вимог державних органів.</li>
+        </ul>
+
+        <h2>4. Сторонні сервіси та передача даних</h2>
+        <p>Ми не продаємо ваші персональні дані за гроші. Для забезпечення роботи Гри технічні дані та дані про використання можуть передаватися або збиратися безпосередньо такими постачальниками послуг згідно з їхніми власними політиками конфіденційності:</p>
+        <ul>
+          <li><strong>Unity Technologies (Unity Engine, Unity Ads, Unity Analytics):</strong> <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
+          <li><strong>Google Play Services / платформа Android:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        </ul>
+        <p>Ми також можемо розкрити дані, якщо цього вимагає закон, рішення суду або законний запит державних органів, для захисту наших законних прав чи безпеки користувачів, а також у разі злиття, поглинання або передачі активів Гри.</p>
+
+        <h2>5. Міжнародна передача даних</h2>
+        <p>Наші сторонні партнери (зокрема Unity Technologies і постачальники платформи) працюють по всьому світу. У зв’язку з цим дані можуть передаватися та оброблятися на серверах за межами країни вашого проживання, зокрема у США та інших державах, де закони про захист даних можуть відрізнятися від законів вашої країни. Коли цього вимагає законодавство (наприклад, GDPR), передача спирається на належні гарантії, що застосовуються такими партнерами (зокрема Стандартні договірні положення — SCCs або інші передбачені законом механізми).</p>
+
+        <h2>6. Зберігання та видалення даних</h2>
+        <ul>
+          <li><strong>Локальні дані Гри:</strong> налаштування або прогрес, збережені локально на пристрої, зберігаються до очищення даних додатку або видалення Гри.</li>
+          <li><strong>Листи до підтримки:</strong> повідомлення на <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a> зберігаються лише стільки, скільки потрібно для вирішення запиту та виконання юридичних вимог (зазвичай не довше 12 місяців після завершення звернення).</li>
+          <li><strong>Дані SDK Unity:</strong> зберігаються та видаляються згідно з політикою й строками зберігання Unity Technologies.</li>
+        </ul>
+        <p>Щоб запросити доступ або видалення персональних даних, що зберігаються безпосередньо у Розробника, напишіть на <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a>. Щоб видалити або скинути рекламні дані на пристрої Android, скористайтеся розділом керування рекламним ідентифікатором у налаштуваннях пристрою.</p>
+
+        <h2>7. Керування рекламою та відмова від персоналізації</h2>
+        <p>Ви можете обмежити персоналізовану рекламу або відмовитися від неї у будь-який момент:</p>
+        <ul>
+          <li><strong>Налаштування Android:</strong> відкрийте <em>Налаштування → Конфіденційність → Реклама</em> (або <em>Налаштування → Google → Реклама</em> залежно від версії Android) та оберіть <strong>Видалити рекламний ідентифікатор</strong> або <strong>Скинути рекламний ідентифікатор</strong> / відмовтеся від персоналізації.</li>
+          <li><strong>Внутрішньоігрові налаштування конфіденційності:</strong> там, де цього вимагає закон (зокрема в ЄЕЗ, Великій Британії або окремих штатах США), Unity Ads показує вікно керування згодою, де можна змінити налаштування реклами або відмовитися від її персоналізації.</li>
+        </ul>
+        <p>Зверніть увагу: відмова від персоналізованої реклами не вимикає рекламу повністю — ви все одно можете бачити неперсоналізовану (контекстну) рекламу.</p>
+
+        <h2>8. Ваші права щодо захисту даних</h2>
+        <h3>ЄЕЗ, Велика Британія та Швейцарія (GDPR / UK GDPR)</h3>
+        <p>Залежно від країни проживання ви можете мати право на доступ до персональних даних, їх виправлення або видалення, обмеження чи заперечення проти обробки (включно з прямим маркетингом), перенесення даних, відкликання згоди в будь-який час, а також подання скарги до місцевого органу з питань захисту персональних даних.</p>
+
+        <h3>Резиденти США (зокрема закони Каліфорнії CCPA/CPRA та інших штатів)</h3>
+        <p>Відповідно до законодавства штатів США про захист конфіденційності (Каліфорнія, Вірджинія, Колорадо, Коннектикут, Техас та інші штати з аналогічними нормами), ви можете мати право знати, які дані збираються, вимагати їх видалення чи виправлення, відмовитися від таргетованої реклами та не зазнавати дискримінації за реалізацію своїх прав.</p>
+        <p>Хоча ми не продаємо персональні дані за гроші, передача ідентифікаторів пристрою та IP-адреси рекламним мережам (наприклад, Unity Ads) для крос-контекстної поведінкової реклами може кваліфікуватися як «передача» (sharing) або «продаж» (sale) за деякими законами штатів США (зокрема CCPA/CPRA). Ви можете відмовитися від цього через налаштування рекламного ідентифікатора Android (розділ 7), налаштування конфіденційності Unity у Грі або звернувшись на <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a>.</p>
+
+        <h3>Україна та інші юрисдикції</h3>
+        <p>Користувачі в Україні та інших країнах також користуються правами, передбаченими місцевим законодавством про захист персональних даних (зокрема правом знати про мету та місцезнаходження обробки, отримувати доступ до своїх даних, вимагати їх виправлення, заперечувати проти обробки та вимагати видалення). Для реалізації цих прав зверніться на email, вказаний нижче.</p>
+
+        <h2>9. Конфіденційність дітей</h2>
+        <p>Гра The Listener <strong>не призначена для дітей віком до 13 років</strong> (або вищого мінімального віку, встановленого місцевим законом, наприклад до 16 років у деяких країнах ЄЕЗ для надання цифрової згоди). Ми свідомо не збираємо персональні дані дітей до 13 років. Якщо ви є батьками або опікуном і вважаєте, що дитина надала нам персональні дані через Гру, напишіть на <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a>, щоб ми могли оперативно перевірити та видалити цю інформацію.</p>
+
+        <h2>10. Безпека даних</h2>
+        <p>Ми вживаємо розумних технічних та організаційних заходів і використовуємо перевірених постачальників платформи та SDK (які застосовують стандартне шифрування передачі даних HTTPS/TLS) для захисту інформації у зв’язку з The Listener. Водночас жоден спосіб передачі через інтернет або електронного зберігання не забезпечує абсолютного захисту, тому повну безпеку не можна гарантувати.</p>
+
+        <h2>11. Зміни до цієї Політики</h2>
+        <p>Ми можемо періодично оновлювати цю Політику конфіденційності, щоб відображати зміни у Грі, підключених SDK або вимогах законодавства. Актуальна версія публікується на цій сторінці з оновленою датою набрання чинності. Продовжуючи користуватися Грою після набрання чинності змінами, ви підтверджуєте ознайомлення з оновленою Політикою.</p>
+
+        <h2>12. Контакти</h2>
+        <p>Якщо у вас є запитання, запити або зауваження щодо цієї Політики конфіденційності чи ваших прав, звертайтеся до Розробника:</p>
+        <ul>
+          <li><strong>Розробник:</strong> Zubak Oleksandr</li>
+          <li><strong>Гра:</strong> The Listener</li>
+          <li><strong>Email:</strong> <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <hr class="divider">
+
+      <!-- RUSSIAN -->
+      <section id="ru" lang="ru" class="policy">
+        <h1>Политика конфиденциальности</h1>
+        <p class="meta">
+          <strong>Игра:</strong> The Listener &nbsp;|&nbsp;
+          <strong>Разработчик:</strong> Zubak Oleksandr &nbsp;|&nbsp;
+          <strong>Дата вступления в силу:</strong> 31 декабря 2026 г.
+        </p>
+
+        <p>Настоящая Политика конфиденциальности описывает, как <strong>Zubak Oleksandr</strong> («Разработчик», «мы») собирает, использует, передаёт и защищает информацию, когда вы скачиваете, устанавливаете или играете в мобильную игру <strong>The Listener</strong> («Игра»).</p>
+
+        <div class="summary-box">
+          <strong>Кратко о главном:</strong> Игра The Listener не требует регистрации аккаунта и напрямую не запрашивает ваше настоящее имя, номер телефона, контакты, фотографии, камеру, микрофон или точную геолокацию GPS. Игра использует интернет для показа рекламы, работы рейтингов и проверки обновлений, а также работает на движке <strong>Unity</strong> с подключёнными <strong>Unity Ads</strong> и <strong>Unity Analytics</strong>, которые могут автоматически обрабатывать технические, игровые и рекламные данные. Игра предназначена для аудитории <strong>от 13 лет и старше</strong>.
+        </div>
+
+        <h2>1. Какие данные собираем мы и сторонние SDK</h2>
+        <p>Мы не просим создавать учётную запись в The Listener и не собираем намеренно чувствительные персональные данные (такие как этническое происхождение, сведения о здоровье, биометрические данные или точную геолокацию).</p>
+        <p>Однако во время работы Игры автоматически или добровольно могут обрабатываться следующие категории данных:</p>
+        <ul>
+          <li><strong>Технические данные и сведения об устройстве (Unity Engine / Unity Analytics / Unity Ads):</strong> модель и производитель устройства, версия операционной системы, язык интерфейса, разрешение экрана, тип сети / оператор связи, версия Игры, отчёты об ошибках и сбоях, IP-адрес (может использоваться для определения приблизительного местоположения — страны или региона).</li>
+          <li><strong>Идентификаторы:</strong> сбрасываемые рекламные идентификаторы платформы (например, рекламный идентификатор Google / AAID) и внутренние идентификаторы установки или игрока, создаваемые SDK Unity.</li>
+          <li><strong>Игровая статистика и аналитика (Unity Analytics):</strong> время и длительность игровых сессий, прогресс, игровые события, взаимодействие с функциями и показатели производительности.</li>
+          <li><strong>Рекламные данные (Unity Ads):</strong> показы рекламы, нажатия, просмотры видеорекламы, частота показов и технические сигналы для защиты от мошенничества.</li>
+          <li><strong>Рейтинги и обновления (доступ в интернет):</strong> базовые технические данные соединения (включая IP-адрес и версию Игры), необходимые для проверки обновлений и загрузки/отображения рейтингов. Если игрок отправляет свой результат или никнейм в таблицу лидеров, эти данные обрабатываются для показа рейтинга.</li>
+          <li><strong>Обращения в поддержку (добровольно):</strong> если вы пишете нам на <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a>, мы получаем ваш адрес электронной почты и текст сообщения исключительно для ответа на ваш запрос.</li>
+        </ul>
+
+        <h2>2. Как используются данные</h2>
+        <p>Обрабатываемая в Игре информация используется для следующих целей:</p>
+        <ul>
+          <li>обеспечение работы, поддержки и обновлений The Listener, включая работу рейтингов;</li>
+          <li>анализ игрового процесса, оценка производительности, диагностика сбоев и исправление ошибок (Unity Analytics);</li>
+          <li>показ контекстной или персонализированной рекламы, ограничение частоты показов, оценка эффективности рекламы и предотвращение мошенничества (Unity Ads);</li>
+          <li>защита безопасности и целостности Игры (включая предотвращение нечестной игры и злоупотреблений);</li>
+          <li>ответы на обращения пользователей и соблюдение требований закона.</li>
+        </ul>
+
+        <h2>3. Правовые основания обработки (ЕЭЗ, Великобритания и Швейцария)</h2>
+        <p>В случаях, когда применим Общий регламент ЕС по защите данных (GDPR), UK GDPR или законодательство Швейцарии, обработка данных опирается на следующие правовые основания:</p>
+        <ul>
+          <li><strong>Согласие:</strong> для персонализированной рекламы, необязательной аналитики или использования рекламных идентификаторов там, где закон требует согласия. Его можно отозвать в любое время через настройки конфиденциальности в Игре (если предусмотрено) или настройки устройства.</li>
+          <li><strong>Законные интересы:</strong> для поддержания основной работы Игры, диагностики и исправления ошибок, предотвращения мошенничества, показа неперсонализированной (контекстной) рекламы и ответов на письма поддержки — если эти интересы не нарушают ваши права.</li>
+          <li><strong>Исполнение договора:</strong> для предоставления основных запрошенных функций Игры (например, обновлений и рейтингов).</li>
+          <li><strong>Юридическая обязанность:</strong> для соблюдения требований законодательства и законных запросов государственных органов.</li>
+        </ul>
+
+        <h2>4. Сторонние сервисы и передача данных</h2>
+        <p>Мы не продаём ваши персональные данные за деньги. Для работы Игры технические и статистические данные могут передаваться или собираться напрямую следующими поставщиками услуг в соответствии с их собственными политиками конфиденциальности:</p>
+        <ul>
+          <li><strong>Unity Technologies (Unity Engine, Unity Ads, Unity Analytics):</strong> <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
+          <li><strong>Google Play Services / платформа Android:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        </ul>
+        <p>Мы также можем раскрыть информацию, если этого требует закон, постановление суда или законный запрос государственных органов, для защиты наших законных прав и безопасности пользователей, а также при слиянии, поглощении или передаче активов Игры.</p>
+
+        <h2>5. Международная передача данных</h2>
+        <p>Наши сторонние партнёры (включая Unity Technologies и поставщиков платформы) работают по всему миру. В связи с этим данные могут передаваться и обрабатываться на серверах за пределами страны вашего проживания, включая США и другие страны, законы которых о защите данных могут отличаться от законов вашей юрисдикции. Там, где это требуется законом (например, по GDPR), передача опирается на надлежащие гарантии со стороны партнёров, такие как Стандартные договорные положения (SCCs) или применимые решения об адекватности защиты.</p>
+
+        <h2>6. Хранение и удаление данных</h2>
+        <ul>
+          <li><strong>Локальные данные Игры:</strong> настройки и прогресс, сохранённые на устройстве, остаются там до очистки данных приложения или удаления Игры.</li>
+          <li><strong>Письма в поддержку:</strong> сообщения на <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a> хранятся только столько, сколько необходимо для решения вопроса и соблюдения юридических требований (как правило, не дольше 12 месяцев после закрытия обращения).</li>
+          <li><strong>Данные SDK Unity:</strong> хранятся и удаляются согласно правилам и срокам хранения Unity Technologies.</li>
+        </ul>
+        <p>Чтобы запросить доступ или удаление персональных данных, хранящихся непосредственно у Разработчика, напишите на <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a>. Чтобы удалить или сбросить рекламные данные на устройстве Android, воспользуйтесь разделом управления рекламным идентификатором в настройках устройства.</p>
+
+        <h2>7. Управление рекламой и отказ от персонализации</h2>
+        <p>Вы можете ограничить персонализированную рекламу или отказаться от неё в любой момент:</p>
+        <ul>
+          <li><strong>Настройки Android:</strong> откройте <em>Настройки → Конфиденциальность → Реклама</em> (или <em>Настройки → Google → Реклама</em>, в зависимости от версии Android) и выберите <strong>Удалить рекламный идентификатор</strong> или <strong>Сбросить рекламный идентификатор</strong> / отключите персонализацию.</li>
+          <li><strong>Внутриигровые настройки конфиденциальности:</strong> там, где это требуется по закону (например, в ЕЭЗ, Великобритании и отдельных штатах США), Unity Ads показывает окно управления согласием, позволяющее изменить предпочтения или отказаться от персонализированной рекламы.</li>
+        </ul>
+        <p>Обратите внимание: отказ от персонализации не отключает рекламу полностью — вам по-прежнему может показываться неперсонализированная (контекстная) реклама.</p>
+
+        <h2>8. Ваши права на конфиденциальность</h2>
+        <h3>ЕЭЗ, Великобритания и Швейцария (GDPR / UK GDPR)</h3>
+        <p>В зависимости от страны проживания вы можете иметь право на доступ к персональным данным, их исправление или удаление, ограничение или возражение против обработки (включая прямой маркетинг), перенос данных, отзыв согласия в любое время, а также подачу жалобы в местный надзорный орган по защите персональных данных.</p>
+
+        <h3>Жители США (включая законы Калифорнии CCPA/CPRA и других штатов)</h3>
+        <p>В соответствии с применимыми законами штатов США о защите данных (Калифорния, Вирджиния, Колорадо, Коннектикут, Техас и другие штаты с аналогичными законами) вы можете иметь право знать, какие данные собираются, запрашивать их удаление или исправление, отказываться от таргетированной рекламы и не подвергаться дискриминации за реализацию своих прав.</p>
+        <p>Хотя мы не продаём персональные данные за денежное вознаграждение, передача идентификаторов устройства и IP-адреса рекламным сетям (таким как Unity Ads) для кросс-контекстной поведенческой рекламы может считаться «передачей» (sharing) или «продажей» (sale) по некоторым законам штатов США (например, CCPA/CPRA). Вы можете отказаться от этого с помощью настроек рекламного идентификатора Android (раздел 7), настроек конфиденциальности Unity в Игре или написав на <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a>.</p>
+
+        <h3>Другие регионы</h3>
+        <p>Игроки за пределами ЕЭЗ, Великобритании и США (в том числе в Украине и других странах) также обладают правами по местному законодательству о защите персональных данных (включая право знать о целях и месте обработки, доступ, исправление, возражение и удаление данных). Для реализации этих прав напишите на указанный ниже email.</p>
+
+        <h2>9. Конфиденциальность детей</h2>
+        <p>Игра The Listener <strong>не предназначена для детей младше 13 лет</strong> (или более высокого возраста, установленного местным законом, например до 16 лет в ряде стран ЕЭЗ для цифрового согласия). Мы сознательно не собираем персональные данные детей до 13 лет. Если вы являетесь родителем или опекуном и считаете, что ребёнок передал нам персональные данные через Игру, напишите на <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a>, чтобы мы оперативно проверили и удалили эту информацию.</p>
+
+        <h2>10. Безопасность данных</h2>
+        <p>Мы принимаем разумные технические и организационные меры, а также используем надёжных поставщиков платформы и SDK (применяющих стандартное шифрование передачи данных HTTPS/TLS) для защиты данных, обрабатываемых в связи с The Listener. При этом ни один способ передачи через интернет или электронного хранения не обеспечивает абсолютного отсутствия рисков, поэтому полная безопасность не может быть гарантирована.</p>
+
+        <h2>11. Изменения в Политике</h2>
+        <p>Мы можем периодически обновлять настоящую Политику конфиденциальности, чтобы отражать изменения в Игре, используемых SDK или требованиях закона. Обновлённая версия публикуется на этой странице с новой датой вступления в силу. Продолжая пользоваться Игрой после вступления изменений в силу, вы подтверждаете ознакомление с обновлённой Политикой.</p>
+
+        <h2>12. Контакты</h2>
+        <p>Если у вас есть вопросы, запросы или замечания относительно настоящей Политики конфиденциальности или ваших прав, свяжитесь с Разработчиком:</p>
+        <ul>
+          <li><strong>Разработчик:</strong> Zubak Oleksandr</li>
+          <li><strong>Игра:</strong> The Listener</li>
+          <li><strong>Email:</strong> <a href="mailto:kirillzu2010@gmail.com">kirillzu2010@gmail.com</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Zubak Oleksandr &middot; The Listener
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var supported = ['en', 'uk', 'ru'];
+      var titles = {
+        en: 'Privacy Policy — The Listener',
+        uk: 'Політика конфіденційності — The Listener',
+        ru: 'Политика конфиденциальности — The Listener'
+      };
+
+      function getLangFromHash() {
+        var h = (window.location.hash || '').replace('#', '').toLowerCase();
+        return supported.indexOf(h) !== -1 ? h : null;
+      }
+
+      function detectInitialLang() {
+        var fromHash = getLangFromHash();
+        if (fromHash) return fromHash;
+        var nav = (navigator.language || '').toLowerCase();
+        if (nav.indexOf('uk') === 0) return 'uk';
+        if (nav.indexOf('ru') === 0) return 'ru';
+        return 'en';
+      }
+
+      function applyLang(lang, updateHash) {
+        if (supported.indexOf(lang) === -1) lang = 'en';
+        document.documentElement.lang = lang;
+        document.title = titles[lang];
+
+        var sections = document.querySelectorAll('.policy');
+        for (var i = 0; i < sections.length; i++) {
+          var isActive = sections[i].id === lang;
+          sections[i].classList.toggle('active', isActive);
+        }
+
+        var links = document.querySelectorAll('.lang-nav a[data-lang]');
+        for (var j = 0; j < links.length; j++) {
+          var active = links[j].getAttribute('data-lang') === lang;
+          links[j].classList.toggle('active', active);
+          if (active) {
+            links[j].setAttribute('aria-current', 'true');
+          } else {
+            links[j].removeAttribute('aria-current');
+          }
+        }
+
+        if (updateHash && window.history && window.history.replaceState) {
+          window.history.replaceState(null, '', '#' + lang);
+        }
+      }
+
+      document.body.classList.add('js-tabs');
+      applyLang(detectInitialLang(), false);
+
+      var links = document.querySelectorAll('.lang-nav a[data-lang]');
+      for (var k = 0; k < links.length; k++) {
+        links[k].addEventListener('click', function (e) {
+          e.preventDefault();
+          applyLang(this.getAttribute('data-lang'), true);
+        });
+      }
+
+      window.addEventListener('hashchange', function () {
+        var h = getLangFromHash();
+        if (h) applyLang(h, false);
+      });
+    })();
+  </script>
+</body>
+</html>
